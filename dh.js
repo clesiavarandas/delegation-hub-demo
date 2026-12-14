@@ -36,8 +36,10 @@
 
   /* ---------- clientes (clientes fictícios para a demo) ---------- */
   const CLIENTS = ['Client A','Client B','Client C','Client D','Client E','Client F','Client G','Client H','Client I','Client J','Client K','Client L'];
-  const CAL = {'Client A':[['L','Monthly close of on-calls and interventions']], 'Client B':[[19,'Consultants submit timesheets, on-calls and overtime'],[22,'Manager approves timesheets'],[4,'On-call and overtime email to each subsidiary']]};
-  function realClients(){ return CLIENTS.map(name => ({id:'c' + uid(), name, owner:'', backup:'', manual:'', drive:'', cal:(CAL[name] || []).map(([day, label]) => ({id:uid(), day, label})), docs:[]})); }
+  const CAL = {'Client A':[['L','Monthly close of on-calls and interventions']], 'Client C':[[25,'Monthly timesheet validation']], 'Client E':[[1,'Overtime report to client manager']], 'Client B':[[19,'Consultants submit timesheets, on-calls and overtime'],[22,'Manager approves timesheets'],[4,'On-call and overtime email to each subsidiary']]};
+  /* demo: example owners/backups so every coverage status is visible */
+  const DEMO_COVER = [['m1','m2'],['m1','m3'],['m2','m1'],['m2','m4'],['m3','m5'],['m3',''],['m4','m6'],['m4','m1'],['m5','m3'],['m5',''],['m6','m2'],['','']];
+  function realClients(){ return CLIENTS.map((name, i) => { const [owner, backup] = DEMO_COVER[i] || ['','']; const slug = name.toLowerCase().replace(/\s+/g,'-'); return {id:'c' + uid(), name, owner, backup, manual: owner ? 'https://example.com/manuals/' + slug : '', drive: owner ? 'https://example.com/drive/' + slug : '', cal:(CAL[name] || []).map(([day, label]) => ({id:uid(), day, label})), docs:[]}; }); }
   /* ---------- People Operations (do Operations Hub) ---------- */
   const SD = id => 'https://example.com/service-desk/' + id;
   function seedPO(){ const R = (name, sub, url, info) => ({id:uid(), name, sub, url, info});
