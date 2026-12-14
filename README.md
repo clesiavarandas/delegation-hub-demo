@@ -15,7 +15,7 @@
 
 ### [▶ Try the live demo](https://clesiavarandas.github.io/delegation-hub-demo/)
 
-![Delegation Hub overview](docs/screenshots/01-overview.png)
+![Delegation Hub overview](docs/screenshots/01-overview.jpg)
 
 </div>
 
@@ -67,9 +67,9 @@ Plus the details that make a tool pleasant to use every day: **Ctrl K search**, 
 
 <table>
 <tr>
-<td width="33%"><img src="docs/screenshots/03-client.png" alt="Client knowledge base"><br><sub><b>Client view</b> · ownership, deadlines, documents</sub></td>
-<td width="33%"><img src="docs/screenshots/04-away.png" alt="I'll be away handover"><br><sub><b>"I'll be away"</b> · guided handover</sub></td>
-<td width="33%"><img src="docs/screenshots/05-dark.png" alt="Dark mode"><br><sub><b>Dark mode</b></sub></td>
+<td width="33%"><img src="docs/screenshots/03-client.jpg" alt="Client knowledge base"><br><sub><b>Client view</b> · ownership, deadlines, documents</sub></td>
+<td width="33%"><img src="docs/screenshots/04-away.jpg" alt="I'll be away handover"><br><sub><b>"I'll be away"</b> · guided handover</sub></td>
+<td width="33%"><img src="docs/screenshots/05-dark.jpg" alt="Dark mode"><br><sub><b>Dark mode</b></sub></td>
 </tr>
 </table>
 
