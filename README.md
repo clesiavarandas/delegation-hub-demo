@@ -155,7 +155,7 @@ docs/
 
 <div align="center">
 
-**Clésia Varandas** · People Ops, Innovative Tech · Devoteam Portugal<br/>
+**Clésia Varandas** · People Ops · Devoteam Portugal<br/>
 *Designing People Ops tools with AI, from the problem to the product.*
 
 [GitHub](https://github.com/clesiavarandas)
